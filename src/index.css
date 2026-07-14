@@ -1,0 +1,18 @@
+@import "tailwindcss";
+.container {
+  width:100%;
+
+  height: 100vh;
+ 
+  /*background-image: url('https://tse1.mm.bing.net/th/id/OIP.IgTLOvYtZJsYpAekAkBziwHaEo?pid=Api&P=0&h=180');*/
+  background-color: rgb(117, 248, 255);
+ 
+}
+*{
+  margin: 0;
+  padding:0;
+  outline:0;
+}
+input{
+  padding-left: 10px;
+}
